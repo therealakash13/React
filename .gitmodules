@@ -1,0 +1,24 @@
+[submodule "Keeper_App"]
+	path = Keeper_App
+	url = https://github.com/therealakash13/Keeper_App.git
+[submodule "props_and_vars"]
+	path = props_and_vars
+	url = https://github.com/therealakash13/props_and_vars.git
+[submodule "manual-react-app"]
+	path = manual-react-app
+	url = https://github.com/therealakash13/manual-react-app.git
+[submodule "react-props"]
+	path = react-props
+	url = https://github.com/therealakash13/react-props.git
+[submodule "react_mapping"]
+	path = react_mapping
+	url = https://github.com/therealakash13/react_mapping.git
+[submodule "react_conditionals"]
+	path = react_conditionals
+	url = https://github.com/therealakash13/react_conditionals.git
+[submodule "react_useState_hook"]
+	path = react_useState_hook
+	url = https://github.com/therealakash13/react_useState_hook.git
+[submodule "react_class_components"]
+	path = react_class_components
+	url = https://github.com/therealakash13/react_class_components.git
