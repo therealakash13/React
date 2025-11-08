@@ -22,3 +22,6 @@
 [submodule "react_class_components"]
 	path = react_class_components
 	url = https://github.com/therealakash13/react_class_components.git
+[submodule "react-form"]
+	path = react-form
+	url = https://github.com/therealakash13/react_form.git
